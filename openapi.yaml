@@ -2019,6 +2019,9 @@ paths:
                   type: boolean
                 click_tracking:
                   type: boolean
+                location_tracking:
+                  type: boolean
+                  description: Add the approximate place (country, region, city) of the reader's IP address to open and click events as `geo`.
                 receiving_enabled:
                   type: boolean
                 receiving_mode:
@@ -5714,7 +5717,7 @@ components:
       - name
       - message
       description: Resend-compatible error. `name` is e.g. validation_error, missing_api_key, invalid_api_key, restricted_api_key, unauthorized,
-        forbidden, not_found, rate_limit_exceeded, daily_quota_exceeded, recipient_rate_limit_exceeded, content_not_allowed, conflict, invalid_idempotency_key, concurrent_idempotent_requests, internal_server_error.
+        forbidden, not_found, rate_limit_exceeded, daily_quota_exceeded, new_sender_limit, recipient_rate_limit_exceeded, content_not_allowed, conflict, invalid_idempotency_key, concurrent_idempotent_requests, internal_server_error.
       additionalProperties: true
     List:
       type: object
@@ -6229,6 +6232,8 @@ components:
         open_tracking:
           type: boolean
         click_tracking:
+          type: boolean
+        location_tracking:
           type: boolean
         receiving_enabled:
           type: boolean
